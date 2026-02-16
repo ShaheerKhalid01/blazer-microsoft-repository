@@ -1,0 +1,43 @@
+@inject UserSession Session
+
+@if (Session.IsRegistered)
+{
+    <p>Welcome back, @Session.UserName!</p>
+}
+else
+{
+    <p>Please register to continue.</p>
+}
+
+@page "/events"
+
+<h2>Upcoming Events</h2>
+
+@foreach (var ev in events)
+{
+    <EventCard EventName="@ev.Name" EventDate="@ev.Date" Location="@ev.Location" />
+}
+
+@code {
+    private List<EventModel> events = new();
+
+
+    protected override void OnInitialized()
+    {
+        // Simulate large dataset efficiently
+        events = Enumerable.Range(1, 1000).Select(i => new EventModel
+        {
+            Name = $"Event {i}",
+            Date = DateTime.Now.AddDays(i),
+            Location = $"City {i}"
+        }).ToList();
+    }
+
+    public class EventModel
+{
+    public string? Name { get; set; }
+    public DateTime Date { get; set; }
+    public string? Location { get; set; }
+}
+
+}

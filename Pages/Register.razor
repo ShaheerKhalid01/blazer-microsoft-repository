@@ -1,0 +1,55 @@
+@page "/register"
+@using Microsoft.AspNetCore.Components.Forms
+@using System.ComponentModel.DataAnnotations
+@inject UserSession Session
+@inject AttendanceService Attendance
+
+<h3>Register for EventEase</h3>
+
+<EditForm Model="@registration" OnValidSubmit="HandleValidSubmit">
+    <DataAnnotationsValidator />
+    <ValidationSummary />
+
+    <div>
+        <label>Name:</label>
+        <InputText @bind-Value="registration.Name" />
+        <ValidationMessage For="@(() => registration.Name)" />
+    </div>
+
+    <div>
+        <label>Email:</label>
+        <InputText @bind-Value="registration.Email" />
+        <ValidationMessage For="@(() => registration.Email)" />
+    </div>
+
+    <button type="submit">Register</button>
+</EditForm>
+
+@if (Session.IsRegistered)
+{
+    <p>Welcome back, @Session.UserName! You are registered with email: @Session.Email</p>
+}
+
+@code {
+    private RegistrationModel registration = new();
+
+    private void HandleValidSubmit()
+    {
+        // Save registration into session and attendance tracker
+        Session.UserName = registration.Name;
+        Session.Email = registration.Email;
+        Attendance.Register(registration.Name!);
+
+        Console.WriteLine($"Registered: {registration.Name}, {registration.Email}");
+    }
+
+    public class RegistrationModel
+    {
+        [Required(ErrorMessage = "Name is required")]
+        public string? Name { get; set; }
+
+        [Required(ErrorMessage = "Email is required")]
+        [EmailAddress(ErrorMessage = "Invalid email format")]
+        public string? Email { get; set; }
+    }
+}

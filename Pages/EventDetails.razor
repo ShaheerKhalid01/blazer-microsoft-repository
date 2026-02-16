@@ -1,0 +1,56 @@
+@inject UserSession Session
+
+@if (Session.IsRegistered)
+{
+    <p>Welcome back, @Session.UserName!</p>
+}
+else
+{
+    <p>Please register to continue.</p>
+}
+
+@page "/eventdetails/{id:int}"
+
+<h2>Event Details</h2>
+
+@if (eventData == null)
+{
+    <p>Event not found. Please return to the <a href="/events">event list</a>.</p>
+}
+else
+{
+    <h3>@eventData.Name</h3>
+    <p>Date: @eventData.Date.ToString("MMMM dd, yyyy")</p>
+    <p>Location: @eventData.Location</p>
+    <a href="/register">Register Now</a>
+}
+
+@code {
+    [Parameter] public int id { get; set; }
+    private EventModel eventData;
+
+    protected override void OnParametersSet()
+    {
+        // Mock lookup
+        if (id > 0 && id <= 1000)
+        {
+            eventData = new EventModel
+            {
+                Name = $"Event {id}",
+                Date = DateTime.Now.AddDays(id),
+                Location = $"City {id}"
+            };
+        }
+        else
+        {
+            eventData = null; // Invalid path handled gracefully
+        }
+    }
+
+    public class EventModel
+    {
+        public string Name { get; set; }
+        public DateTime Date { get; set; }
+        public string Location { get; set; }
+    }
+}
