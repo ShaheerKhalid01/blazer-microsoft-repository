@@ -7,30 +7,8 @@
   "targets": {
     ".NETCoreApp,Version=v10.0": {
       "EventEase/1.0.0": {
-        "dependencies": {
-          "Microsoft.AspNetCore.Components.WebAssembly": "8.0.0"
-        },
         "runtime": {
           "EventEase.dll": {}
-        }
-      },
-      "Microsoft.AspNetCore.Components.WebAssembly/8.0.0": {
-        "dependencies": {
-          "Microsoft.JSInterop.WebAssembly": "8.0.0"
-        },
-        "runtime": {
-          "lib/net8.0/Microsoft.AspNetCore.Components.WebAssembly.dll": {
-            "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.23.53112"
-          }
-        }
-      },
-      "Microsoft.JSInterop.WebAssembly/8.0.0": {
-        "runtime": {
-          "lib/net8.0/Microsoft.JSInterop.WebAssembly.dll": {
-            "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.23.53112"
-          }
         }
       }
     }
@@ -40,20 +18,6 @@
       "type": "project",
       "serviceable": false,
       "sha512": ""
-    },
-    "Microsoft.AspNetCore.Components.WebAssembly/8.0.0": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-qHrccD3+jPesOla0pYhhI7T0qDrIJjffy8L37c7H6R+l88jU7xHdkdBmvmMMsI+r9/vTk6He88IQwy4zAKZmWw==",
-      "path": "microsoft.aspnetcore.components.webassembly/8.0.0",
-      "hashPath": "microsoft.aspnetcore.components.webassembly.8.0.0.nupkg.sha512"
-    },
-    "Microsoft.JSInterop.WebAssembly/8.0.0": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-i7rDTUTwtEnZzukY6qCScCzuvDVANs5tRmeUl84HgY3UvLrVaYVDk8cdipfizc/GfxwUF1TvP8PCmvkHdflMBw==",
-      "path": "microsoft.jsinterop.webassembly/8.0.0",
-      "hashPath": "microsoft.jsinterop.webassembly.8.0.0.nupkg.sha512"
     }
   }
 }

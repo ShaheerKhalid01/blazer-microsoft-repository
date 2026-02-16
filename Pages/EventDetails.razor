@@ -1,17 +1,6 @@
-@inject UserSession Session
-
-@if (Session.IsRegistered)
-{
-    <p>Welcome back, @Session.UserName!</p>
-}
-else
-{
-    <p>Please register to continue.</p>
-}
-
 @page "/eventdetails/{id:int}"
 
-<h2>Event Details</h2>
+<h3>Event Details</h3>
 
 @if (eventData == null)
 {
@@ -19,38 +8,40 @@ else
 }
 else
 {
-    <h3>@eventData.Name</h3>
+    <h4>@eventData.Name</h4>
     <p>Date: @eventData.Date.ToString("MMMM dd, yyyy")</p>
     <p>Location: @eventData.Location</p>
-    <a href="/register">Register Now</a>
 }
 
 @code {
     [Parameter] public int id { get; set; }
-    private EventModel eventData;
 
-    protected override void OnParametersSet()
+    // Nullable to avoid CS8618 warnings
+    private EventModel? eventData;
+
+    protected override void OnInitialized()
     {
-        // Mock lookup
-        if (id > 0 && id <= 1000)
+        // Example: fetch event by id
+        eventData = GetEventById(id);
+    }
+
+    private EventModel? GetEventById(int id)
+    {
+        // Replace with your actual data source
+        var events = new List<EventModel>
         {
-            eventData = new EventModel
-            {
-                Name = $"Event {id}",
-                Date = DateTime.Now.AddDays(id),
-                Location = $"City {id}"
-            };
-        }
-        else
-        {
-            eventData = null; // Invalid path handled gracefully
-        }
+            new EventModel { Id = 1, Name = "Tech Conference", Date = DateTime.Now.AddDays(10), Location = "Islamabad" },
+            new EventModel { Id = 5, Name = "Music Festival", Date = DateTime.Now.AddDays(20), Location = "Rawalpindi" }
+        };
+
+        return events.FirstOrDefault(e => e.Id == id);
     }
 
     public class EventModel
     {
-        public string Name { get; set; }
+        public int Id { get; set; }
+        public string? Name { get; set; }      // nullable to avoid CS8618
         public DateTime Date { get; set; }
-        public string Location { get; set; }
+        public string? Location { get; set; }  // nullable to avoid CS8618
     }
 }

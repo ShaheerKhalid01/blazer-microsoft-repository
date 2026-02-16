@@ -42,11 +42,8 @@ D:\Desktop\Web_Development\EventEase\bin\Debug\net10.0\EventEase.deps.json
 D:\Desktop\Web_Development\EventEase\bin\Debug\net10.0\EventEase.runtimeconfig.json
 D:\Desktop\Web_Development\EventEase\bin\Debug\net10.0\EventEase.dll
 D:\Desktop\Web_Development\EventEase\bin\Debug\net10.0\EventEase.pdb
-D:\Desktop\Web_Development\EventEase\bin\Debug\net10.0\Microsoft.AspNetCore.Components.WebAssembly.dll
-D:\Desktop\Web_Development\EventEase\bin\Debug\net10.0\Microsoft.JSInterop.WebAssembly.dll
 D:\Desktop\Web_Development\EventEase\obj\Debug\net10.0\EmbeddedAttribute.cs
 D:\Desktop\Web_Development\EventEase\obj\Debug\net10.0\ValidatableTypeAttribute.cs
-D:\Desktop\Web_Development\EventEase\obj\Debug\net10.0\EventEase.csproj.AssemblyReference.cache
 D:\Desktop\Web_Development\EventEase\obj\Debug\net10.0\rpswa.dswa.cache.json
 D:\Desktop\Web_Development\EventEase\obj\Debug\net10.0\EventEase.GeneratedMSBuildEditorConfig.editorconfig
 D:\Desktop\Web_Development\EventEase\obj\Debug\net10.0\EventEase.AssemblyInfoInputs.cache
@@ -55,6 +52,7 @@ D:\Desktop\Web_Development\EventEase\obj\Debug\net10.0\EventEase.csproj.CoreComp
 D:\Desktop\Web_Development\EventEase\obj\Debug\net10.0\EventEase.MvcApplicationPartsAssemblyInfo.cache
 D:\Desktop\Web_Development\EventEase\obj\Debug\net10.0\EventEase.RazorAssemblyInfo.cache
 D:\Desktop\Web_Development\EventEase\obj\Debug\net10.0\EventEase.RazorAssemblyInfo.cs
+D:\Desktop\Web_Development\EventEase\obj\Debug\net10.0\EventEase.sourcelink.json
 D:\Desktop\Web_Development\EventEase\obj\Debug\net10.0\rjimswa.dswa.cache.json
 D:\Desktop\Web_Development\EventEase\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
 D:\Desktop\Web_Development\EventEase\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
@@ -67,7 +65,6 @@ D:\Desktop\Web_Development\EventEase\obj\Debug\net10.0\staticwebassets.build.jso
 D:\Desktop\Web_Development\EventEase\obj\Debug\net10.0\staticwebassets.development.json
 D:\Desktop\Web_Development\EventEase\obj\Debug\net10.0\staticwebassets.build.endpoints.json
 D:\Desktop\Web_Development\EventEase\obj\Debug\net10.0\swae.build.ex.cache
-D:\Desktop\Web_Development\EventEase\obj\Debug\net10.0\EventEase.csproj.Up2Date
 D:\Desktop\Web_Development\EventEase\obj\Debug\net10.0\EventEase.dll
 D:\Desktop\Web_Development\EventEase\obj\Debug\net10.0\refint\EventEase.dll
 D:\Desktop\Web_Development\EventEase\obj\Debug\net10.0\EventEase.pdb
